@@ -153,7 +153,51 @@
       text-justify: inter-word;
       margin-bottom: 14px;
     }
+	  
+/* INTRODUCTION BUTTONS */
 
+.intro-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.action-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 20px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: opacity 0.2s ease;
+}
+
+.action-button:hover {
+  opacity: 0.8;
+}
+
+.action-button.primary {
+  background: var(--ink);
+  color: var(--bg);
+}
+
+.action-button.secondary {
+  border: 1px solid var(--line);
+  color: var(--ink);
+}
+
+@media (max-width: 380px) {
+  .intro-actions {
+    flex-direction: column;
+  }
+
+  .action-button {
+    text-align: center;
+  }
+}
     
 /* PROJECT SECTION */
 .project-list {
@@ -238,6 +282,13 @@
   .project-gallery img {
     transition: none;
   }
+}
+
+	.gallery-caption {
+  color: var(--mute);
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 0;
 }
 
    /* CERTIFICATE LIST */
@@ -354,15 +405,6 @@
         gap: 12px 20px;
       }
 
-      .project-card {
-        grid-template-columns: 1fr;
-        gap: 12px;
-      }
-
-      .project-image {
-        max-width: 100%;
-      }
-
       .row {
         grid-template-columns: 1fr;
         gap: 8px;
@@ -440,19 +482,35 @@
 
     <!-- INTRODUCTION -->
 
-    <section id="introduction">
+    
+<section id="introduction">
 
-      <h2>Turning Business Data into Meaningful Insights</h2>
+  <h2>Turning Business Data into Meaningful Insights</h2>
 
-      <div class="introduction">
+  <div class="introduction">
+    <p>
+      I am a Sales Support professional with experience in operational
+      reporting, data management, dashboard development and process
+      automation. I specialise in transforming business data into
+      meaningful reports and actionable insights that support
+      performance monitoring, process improvement and informed
+      business decision-making.
+    </p>
 
-        <p>
-          I am a Sales Support professional with experience in operational reporting, data management, dashboard development and process automation. I focus on transforming business data into meaningful reports and actionable insights that support performance monitoring, process improvement and informed business decisions.
-        </p>
+	  
+<div class="intro-actions">
+  <a href="#projects" class="action-button primary">
+    View My Projects
+  </a>
 
-      </div>
+  <a href="#contact" class="action-button secondary">
+    Contact Me
+  </a>
+</div>
 
-    </section>
+  </div>
+
+</section>
 
     <!-- NAVIGATION -->
 
@@ -510,8 +568,10 @@
           [Add your actual observed results or improvements.]
         </p>
       </div>
+	
+	<p class="gallery-caption">Project Screenshots</p>
 
-      <div class="project-gallery">
+	<div class="project-gallery">
         <a href="images/sales-tracker-1.png" target="_blank"
            rel="noopener noreferrer">
           <img src="images/sales-tracker-1.png"
@@ -565,8 +625,10 @@
           [Add your actual observed results or improvements.]
         </p>
       </div>
-
-      <div class="project-gallery">
+		
+	<p class="gallery-caption">Project Screenshots</p>
+    
+	<div class="project-gallery">
         <a href="images/data-cleaning-1.png" target="_blank"
            rel="noopener noreferrer">
           <img src="images/data-cleaning-1.png"
@@ -620,6 +682,8 @@
           [Explain how stakeholders use the dashboard.]
         </p>
       </div>
+
+		<p class="gallery-caption">Project Screenshots</p>
 
       <div class="project-gallery">
         <a href="images/sales-dashboard-1.png" target="_blank"
@@ -676,6 +740,8 @@
           the dashboard enables.]
         </p>
       </div>
+		
+		<p class="gallery-caption">Project Screenshots</p>
 
       <div class="project-gallery">
         <a href="images/rmk13-dashboard-1.png" target="_blank"
@@ -815,9 +881,9 @@
     </div>
 	
 	<div class="row">
-      <h3>Artificial intelligence</h3>
-      <p>ChatGPT, Google Gemini</p>
-    </div>
+  		<h3>AI Productivity Tools</h3>
+  		<p>ChatGPT, Google Gemini</p>
+	</div>
 
   </section>
 
